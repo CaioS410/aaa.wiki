@@ -1,9 +1,9 @@
 ### Caso de Consulta por Videoconferência - Visão Paciente
 
-
 | | Descrição |
 |--|--|
 | Identificador | UC004 |
+| Atores | Paciente, Médico |
 | Nome| Consulta por Videoconferência |
 | Complexidade | Alta |
 | Pré-Condição | É necessário ter uma consulta agendada |
