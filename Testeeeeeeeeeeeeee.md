@@ -1,5 +1,5 @@
 ### Caso de Consulta por Videoconferência - Visão Paciente
-
+|| Consulta por videoconferência |
 |--|--|
 | Identificador | UC004 |
 | Atores | Paciente \n Médico|
