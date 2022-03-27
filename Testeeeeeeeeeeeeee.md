@@ -1,4 +1,5 @@
 | | Descrição |
+|:--|:--:|
 | Identificador | UC004 |
 | Nome| Consulta por Videoconferência |
 | Complexidade | Alta |
