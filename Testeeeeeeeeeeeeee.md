@@ -12,7 +12,8 @@
 ### Fluxo Principal
 | Ações dos Atores | Ações do Sistema | 
 |----|----|  
-|||  
-|||  
+| 1 - Paciente e Médico inciam a consulta por videoconferência | 2 - Sistema hospeda a videoconferência
+3 - Sistema conclui a videoconferência |  
+|3 - ||  
 |||  
 
