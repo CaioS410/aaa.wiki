@@ -1,4 +1,4 @@
-|  | Descrição |
+| Descrição |
 | --- | --- |
 | Identificador | UC004 |
 | Nome| Consulta por Videoconferência |
