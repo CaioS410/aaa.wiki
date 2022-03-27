@@ -12,6 +12,6 @@
 ### Fluxo Principal
 | Ações dos Atores | Ações do Sistema | 
 |----|----|  
-| 1 - Paciente e Médico inciam a consulta por videoconferência | 2 - Sistema hospeda a videoconferência<br/>3 - Sistema conclui a videoconferência |  
-| | |  
-|||  
+| 1 - Paciente e Médico inciam a consulta por videoconferência | 2 - Sistema hospeda a videoconferência<br/>3 - Sistema conclui a videoconferência<br/4-Sistema atualiza agenda do médico> |  
+| 5- Médico envia resumo da consulta e prescrição para sistema | 6 - Sistema recebe resumo e prescrição da e altera os dados no perfil do paciente|  
+|7 - Paciente recebe resumo e prescrição médica||  
