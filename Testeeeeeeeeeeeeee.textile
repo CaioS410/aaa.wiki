@@ -1,4 +1,4 @@
-### Caso de Consulta por Videoconferência - Visão Paciente
+## Caso de Consulta por Videoconferência - Visão Paciente
 
 || Consulta por videoconferência |
 | Identificador | UC004 |
