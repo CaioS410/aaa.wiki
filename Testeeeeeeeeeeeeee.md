@@ -1,9 +1,10 @@
 ### Caso de Consulta por Videoconferência - Visão Paciente
 
-| | Descrição |
+| | Descrição |https://github.com/CaioS410/aaa/wiki/_new
 |--|--|
 | Identificador | UC004 |
-| Atores | Paciente, Médico |
+| Atores | Paciente|
+||Médico |
 | Nome| Consulta por Videoconferência |
 | Complexidade | Alta |
 | Pré-Condição | É necessário ter uma consulta agendada |
