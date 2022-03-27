@@ -1,3 +1,5 @@
+**Caso de Consulta - Visão Paciente**
+
 | | Descrição |
 |--|--|
 | Identificador | UC004 |
